@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "Hw2TwDxWnUA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\kurtu\\OneDrive\\Masaüstü\\JobSearch\\JobSearch.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.configuration\\9.0.14\\microsoft.extensions.configuration.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.14\\microsoft.extensions.configuration.abstractions.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.configuration.binder\\9.0.14\\microsoft.extensions.configuration.binder.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\9.0.14\\microsoft.extensions.configuration.fileextensions.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.configuration.json\\9.0.14\\microsoft.extensions.configuration.json.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\9.0.14\\microsoft.extensions.fileproviders.abstractions.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\9.0.14\\microsoft.extensions.fileproviders.physical.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\9.0.14\\microsoft.extensions.filesystemglobbing.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.14\\microsoft.extensions.primitives.9.0.14.nupkg.sha512",
+    "C:\\Users\\kurtu\\.nuget\\packages\\system.text.json\\9.0.13\\system.text.json.9.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

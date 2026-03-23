@@ -1,0 +1,46 @@
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\JobSearch.exe
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\JobSearch.deps.json
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\JobSearch.runtimeconfig.json
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\JobSearch.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\JobSearch.pdb
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.Form1.resources
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.csproj.GenerateResource.cache
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.AssemblyInfoInputs.cache
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.AssemblyInfo.cs
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.csproj.CoreCompileInputs.cache
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\refint\JobSearch.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.pdb
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.genruntimeconfig.cache
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\ref\JobSearch.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.Properties.Resources.resources
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\bin\Debug\net9.0-windows\JobSearch.exe
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\bin\Debug\net9.0-windows\JobSearch.deps.json
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\bin\Debug\net9.0-windows\JobSearch.runtimeconfig.json
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\bin\Debug\net9.0-windows\JobSearch.dll
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\bin\Debug\net9.0-windows\JobSearch.pdb
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.Form1.resources
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.Properties.Resources.resources
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.csproj.GenerateResource.cache
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.AssemblyInfoInputs.cache
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.AssemblyInfo.cs
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.csproj.CoreCompileInputs.cache
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.dll
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\refint\JobSearch.dll
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.pdb
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\JobSearch.genruntimeconfig.cache
+C:\Users\kurtu\Videos\Code Archive\C#\C# Projects\JobSearch\obj\Debug\net9.0-windows\ref\JobSearch.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\appsettings.json
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.csproj.AssemblyReference.cache
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\bin\Debug\net9.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\kurtu\OneDrive\Masaüstü\JobSearch\obj\Debug\net9.0-windows\JobSearch.csproj.Up2Date
